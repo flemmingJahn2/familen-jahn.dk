@@ -4,10 +4,10 @@
       {
         "symbol": "NOVO-B.CO",
         "shortName": "Novo Nordisk B A/S",
-        "regularMarketPrice": 281.8,
-        "regularMarketChange": -0.95,
-        "regularMarketChangePercent": -0.34,
-        "regularMarketPreviousClose": 282.75,
+        "regularMarketPrice": 0,
+        "regularMarketChange": null,
+        "regularMarketChangePercent": null,
+        "regularMarketPreviousClose": 281.8,
         "currency": "DKK"
       },
       {
@@ -22,10 +22,10 @@
       {
         "symbol": "DANSKE.CO",
         "shortName": "Danske Bank A/S",
-        "regularMarketPrice": 369.6,
-        "regularMarketChange": -0.3,
-        "regularMarketChangePercent": -0.08,
-        "regularMarketPreviousClose": 369.9,
+        "regularMarketPrice": 0,
+        "regularMarketChange": null,
+        "regularMarketChangePercent": null,
+        "regularMarketPreviousClose": 369.6,
         "currency": "DKK"
       },
       {
@@ -49,10 +49,10 @@
       {
         "symbol": "ORSTED.CO",
         "shortName": "Ørsted A/S",
-        "regularMarketPrice": 143.65,
-        "regularMarketChange": -3.0,
-        "regularMarketChangePercent": -2.05,
-        "regularMarketPreviousClose": 146.65,
+        "regularMarketPrice": 0,
+        "regularMarketChange": null,
+        "regularMarketChangePercent": null,
+        "regularMarketPreviousClose": 143.65,
         "currency": "DKK"
       },
       {
@@ -175,10 +175,10 @@
       {
         "symbol": "PNDORA.CO",
         "shortName": "Pandora A/S",
-        "regularMarketPrice": 928.4,
-        "regularMarketChange": -10.6,
-        "regularMarketChangePercent": -1.13,
-        "regularMarketPreviousClose": 939.0,
+        "regularMarketPrice": 0,
+        "regularMarketChange": null,
+        "regularMarketChangePercent": null,
+        "regularMarketPreviousClose": 928.4,
         "currency": "DKK"
       },
       {
@@ -228,6 +228,6 @@
       }
     ]
   },
-  "generatedAt": "2026-12-08T22:05:04Z",
+  "generatedAt": "2026-12-09T06:45:16Z",
   "source": "Nordnet"
 }
